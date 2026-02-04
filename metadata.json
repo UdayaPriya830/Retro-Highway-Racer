@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Retro Highway Racer",
+  "description": "A high-octane car racing game. To host: Upload to GitHub and link to Vercel. Set process.env.API_KEY in Vercel settings.",
+  "requestFramePermissions": []
+}

@@ -1,26 +1,20 @@
-# 🏎️ Retro Highway Racer
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 
-Retro Highway Racer is a browser-based 2D racing game built using React, TypeScript, and Vite.  
-It delivers a classic retro highway racing experience with smooth canvas-based gameplay.
+# Run and deploy your AI Studio app
 
-## 🚀 Features
-- Retro-style 2D highway racing
-- Smooth canvas-based rendering
-- Built with React + TypeScript
-- Fast development using Vite
-- Ready for deployment
+This contains everything you need to run your app locally.
 
-## 🛠️ Tech Stack
-- Frontend: React, TypeScript
-- Build Tool: Vite
-- Language: JavaScript / TypeScript
+View your app in AI Studio: https://ai.studio/apps/drive/17UKGSsnPI4x8Jjxo19wks17I5oJ9ebZl
 
-## ⚙️ How to Run
-1. Install Node.js
-2. Run:
-   npm install  
-   npm run dev
-3. Open http://localhost:5173
+## Run Locally
 
-## 📄 License
-For learning and personal use.
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
