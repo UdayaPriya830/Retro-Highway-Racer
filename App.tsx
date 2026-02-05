@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import GameCanvas from './components/GameCanvas';
+import GameCanvas from './GameCanvas';
 import { GameState } from './types';
 import { getCommentary } from './services/geminiService';
 
